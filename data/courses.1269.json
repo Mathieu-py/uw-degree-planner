@@ -1,6 +1,6 @@
 {
   "termId": 1269,
-  "fetchedAt": "2026-11-22T15:14:53.667Z",
+  "fetchedAt": "2026-11-29T16:11:57.273Z",
   "courseCount": 10737,
   "courses": [
     {
@@ -884,13 +884,13 @@
       },
       "sections": [
         {
-          "id": 6368,
-          "enrollment_total": 283,
+          "id": 6369,
+          "enrollment_total": 45,
           "enrollment_capacity": 9999
         },
         {
-          "id": 6369,
-          "enrollment_total": 45,
+          "id": 6368,
+          "enrollment_total": 283,
           "enrollment_capacity": 9999
         }
       ]
@@ -1782,7 +1782,13 @@
         "liked": 0.6956521739130435,
         "filled_count": 23
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 6132,
+          "enrollment_total": 41,
+          "enrollment_capacity": 90
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "afm322",
@@ -3174,7 +3180,7 @@
       "sections": [
         {
           "id": 4934,
-          "enrollment_total": 109,
+          "enrollment_total": 108,
           "enrollment_capacity": 120
         }
       ],
@@ -3210,7 +3216,7 @@
       "sections": [
         {
           "id": 4935,
-          "enrollment_total": 110,
+          "enrollment_total": 109,
           "enrollment_capacity": 120
         }
       ],
@@ -3233,7 +3239,7 @@
       "sections": [
         {
           "id": 4937,
-          "enrollment_total": 108,
+          "enrollment_total": 107,
           "enrollment_capacity": 120
         }
       ],
@@ -3309,7 +3315,7 @@
       "sections": [
         {
           "id": 4940,
-          "enrollment_total": 109,
+          "enrollment_total": 108,
           "enrollment_capacity": 120
         }
       ],
@@ -4947,11 +4953,6 @@
           "enrollment_capacity": 37
         },
         {
-          "id": 3567,
-          "enrollment_total": 16,
-          "enrollment_capacity": 37
-        },
-        {
           "id": 8407,
           "enrollment_total": 22,
           "enrollment_capacity": 37
@@ -4964,6 +4965,11 @@
         {
           "id": 3568,
           "enrollment_total": 29,
+          "enrollment_capacity": 37
+        },
+        {
+          "id": 3567,
+          "enrollment_total": 16,
           "enrollment_capacity": 37
         },
         {
@@ -9101,33 +9107,7 @@
         "liked": 0.4166666666666667,
         "filled_count": 12
       },
-      "sections": [
-        {
-          "id": 3422,
-          "enrollment_total": 63,
-          "enrollment_capacity": 65
-        },
-        {
-          "id": 3423,
-          "enrollment_total": 26,
-          "enrollment_capacity": 65
-        },
-        {
-          "id": 3424,
-          "enrollment_total": 65,
-          "enrollment_capacity": 65
-        },
-        {
-          "id": 3425,
-          "enrollment_total": 56,
-          "enrollment_capacity": 65
-        },
-        {
-          "id": 3486,
-          "enrollment_total": 65,
-          "enrollment_capacity": 65
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -13215,9 +13195,9 @@
           "enrollment_capacity": 1
         },
         {
-          "id": 9069,
+          "id": 9110,
           "enrollment_total": 1,
-          "enrollment_capacity": 5
+          "enrollment_capacity": 1
         },
         {
           "id": 9109,
@@ -13225,9 +13205,9 @@
           "enrollment_capacity": 2
         },
         {
-          "id": 9110,
+          "id": 9069,
           "enrollment_total": 1,
-          "enrollment_capacity": 1
+          "enrollment_capacity": 5
         }
       ]
     },
@@ -15775,7 +15755,7 @@
       "sections": [
         {
           "id": 6906,
-          "enrollment_total": 51,
+          "enrollment_total": 50,
           "enrollment_capacity": 60
         }
       ],
@@ -19613,43 +19593,8 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 4167,
-          "enrollment_total": 23,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4178,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
           "id": 4166,
           "enrollment_total": 25,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4162,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4176,
-          "enrollment_total": 23,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4158,
-          "enrollment_total": 21,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4173,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4179,
-          "enrollment_total": 23,
           "enrollment_capacity": 25
         },
         {
@@ -19658,28 +19603,8 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 4164,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
           "id": 4172,
           "enrollment_total": 25,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4163,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4159,
-          "enrollment_total": 21,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4165,
-          "enrollment_total": 19,
           "enrollment_capacity": 25
         },
         {
@@ -19703,13 +19628,38 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 4168,
-          "enrollment_total": 23,
+          "id": 4178,
+          "enrollment_total": 24,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4162,
+          "enrollment_total": 24,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4173,
+          "enrollment_total": 24,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4164,
+          "enrollment_total": 24,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4163,
+          "enrollment_total": 24,
           "enrollment_capacity": 25
         },
         {
           "id": 4169,
           "enrollment_total": 24,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4167,
+          "enrollment_total": 23,
           "enrollment_capacity": 25
         },
         {
@@ -19720,6 +19670,36 @@
         {
           "id": 4160,
           "enrollment_total": 22,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4176,
+          "enrollment_total": 23,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4158,
+          "enrollment_total": 21,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4179,
+          "enrollment_total": 23,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4159,
+          "enrollment_total": 21,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4165,
+          "enrollment_total": 19,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 4168,
+          "enrollment_total": 23,
           "enrollment_capacity": 25
         },
         {
@@ -19820,7 +19800,13 @@
         "liked": 0.3684210526315789,
         "filled_count": 38
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 3400,
+          "enrollment_total": 112,
+          "enrollment_capacity": 120
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "econ221",
@@ -23036,13 +23022,13 @@
           "enrollment_capacity": 446
         },
         {
-          "id": 7374,
-          "enrollment_total": 334,
+          "id": 7325,
+          "enrollment_total": 323,
           "enrollment_capacity": 340
         },
         {
-          "id": 7325,
-          "enrollment_total": 323,
+          "id": 7374,
+          "enrollment_total": 334,
           "enrollment_capacity": 340
         }
       ],
@@ -23204,6 +23190,11 @@
           "enrollment_capacity": 32
         },
         {
+          "id": 7084,
+          "enrollment_total": 30,
+          "enrollment_capacity": 32
+        },
+        {
           "id": 7315,
           "enrollment_total": 19,
           "enrollment_capacity": 19
@@ -23217,11 +23208,6 @@
           "id": 7087,
           "enrollment_total": 23,
           "enrollment_capacity": 24
-        },
-        {
-          "id": 7084,
-          "enrollment_total": 30,
-          "enrollment_capacity": 32
         }
       ],
       "units": 0.25,
@@ -23639,8 +23625,23 @@
           "enrollment_capacity": 32
         },
         {
-          "id": 7093,
-          "enrollment_total": 27,
+          "id": 7140,
+          "enrollment_total": 32,
+          "enrollment_capacity": 32
+        },
+        {
+          "id": 7098,
+          "enrollment_total": 31,
+          "enrollment_capacity": 32
+        },
+        {
+          "id": 7102,
+          "enrollment_total": 31,
+          "enrollment_capacity": 32
+        },
+        {
+          "id": 7112,
+          "enrollment_total": 31,
           "enrollment_capacity": 32
         },
         {
@@ -23664,18 +23665,8 @@
           "enrollment_capacity": 32
         },
         {
-          "id": 7099,
-          "enrollment_total": 29,
-          "enrollment_capacity": 30
-        },
-        {
           "id": 7103,
           "enrollment_total": 26,
-          "enrollment_capacity": 32
-        },
-        {
-          "id": 7098,
-          "enrollment_total": 31,
           "enrollment_capacity": 32
         },
         {
@@ -23684,18 +23675,8 @@
           "enrollment_capacity": 32
         },
         {
-          "id": 7100,
-          "enrollment_total": 30,
-          "enrollment_capacity": 30
-        },
-        {
           "id": 7113,
           "enrollment_total": 30,
-          "enrollment_capacity": 32
-        },
-        {
-          "id": 7102,
-          "enrollment_total": 31,
           "enrollment_capacity": 32
         },
         {
@@ -23704,9 +23685,24 @@
           "enrollment_capacity": 32
         },
         {
-          "id": 7140,
-          "enrollment_total": 32,
+          "id": 7093,
+          "enrollment_total": 27,
           "enrollment_capacity": 32
+        },
+        {
+          "id": 7095,
+          "enrollment_total": 28,
+          "enrollment_capacity": 32
+        },
+        {
+          "id": 7099,
+          "enrollment_total": 29,
+          "enrollment_capacity": 30
+        },
+        {
+          "id": 7100,
+          "enrollment_total": 30,
+          "enrollment_capacity": 30
         },
         {
           "id": 7250,
@@ -23717,16 +23713,6 @@
           "id": 7274,
           "enrollment_total": 27,
           "enrollment_capacity": 28
-        },
-        {
-          "id": 7112,
-          "enrollment_total": 31,
-          "enrollment_capacity": 32
-        },
-        {
-          "id": 7095,
-          "enrollment_total": 28,
-          "enrollment_capacity": 32
         }
       ],
       "units": 0.25,
@@ -25676,7 +25662,7 @@
       "sections": [
         {
           "id": 9020,
-          "enrollment_total": 3,
+          "enrollment_total": 5,
           "enrollment_capacity": 20
         }
       ],
@@ -28752,12 +28738,12 @@
           "enrollment_capacity": 1
         },
         {
-          "id": 7186,
+          "id": 7187,
           "enrollment_total": 1,
           "enrollment_capacity": 1
         },
         {
-          "id": 7187,
+          "id": 7186,
           "enrollment_total": 1,
           "enrollment_capacity": 1
         },
@@ -29788,7 +29774,7 @@
       "sections": [
         {
           "id": 4798,
-          "enrollment_total": 119,
+          "enrollment_total": 118,
           "enrollment_capacity": 120
         }
       ],
@@ -29888,7 +29874,7 @@
       "sections": [
         {
           "id": 8152,
-          "enrollment_total": 120,
+          "enrollment_total": 119,
           "enrollment_capacity": 134
         }
       ],
@@ -29954,7 +29940,7 @@
       "sections": [
         {
           "id": 4803,
-          "enrollment_total": 119,
+          "enrollment_total": 118,
           "enrollment_capacity": 120
         }
       ],
@@ -30101,7 +30087,7 @@
       "sections": [
         {
           "id": 8153,
-          "enrollment_total": 120,
+          "enrollment_total": 119,
           "enrollment_capacity": 132
         }
       ],
@@ -31974,13 +31960,7 @@
         "liked": 0.6666666666666666,
         "filled_count": 3
       },
-      "sections": [
-        {
-          "id": 5349,
-          "enrollment_total": 6,
-          "enrollment_capacity": 50
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [
         "geron245",
@@ -35207,7 +35187,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 6361,
+          "enrollment_total": 6,
+          "enrollment_capacity": 1000
+        }
+      ]
     },
     {
       "id": 7739,
@@ -37446,7 +37432,7 @@
         },
         {
           "id": 4545,
-          "enrollment_total": 107,
+          "enrollment_total": 106,
           "enrollment_capacity": 95
         },
         {
@@ -38552,13 +38538,7 @@
         "liked": 0.6,
         "filled_count": 15
       },
-      "sections": [
-        {
-          "id": 4887,
-          "enrollment_total": 70,
-          "enrollment_capacity": 75
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -40475,13 +40455,13 @@
           "enrollment_capacity": 446
         },
         {
-          "id": 7328,
-          "enrollment_total": 439,
+          "id": 7329,
+          "enrollment_total": 442,
           "enrollment_capacity": 446
         },
         {
-          "id": 7329,
-          "enrollment_total": 443,
+          "id": 7328,
+          "enrollment_total": 439,
           "enrollment_capacity": 446
         }
       ],
@@ -40515,28 +40495,13 @@
           "enrollment_capacity": 120
         },
         {
-          "id": 7335,
-          "enrollment_total": 116,
-          "enrollment_capacity": 120
-        },
-        {
-          "id": 7336,
-          "enrollment_total": 112,
-          "enrollment_capacity": 120
-        },
-        {
-          "id": 7337,
-          "enrollment_total": 116,
+          "id": 7340,
+          "enrollment_total": 105,
           "enrollment_capacity": 120
         },
         {
           "id": 7338,
           "enrollment_total": 116,
-          "enrollment_capacity": 120
-        },
-        {
-          "id": 7340,
-          "enrollment_total": 105,
           "enrollment_capacity": 120
         },
         {
@@ -40547,6 +40512,11 @@
         {
           "id": 7343,
           "enrollment_total": 113,
+          "enrollment_capacity": 120
+        },
+        {
+          "id": 7337,
+          "enrollment_total": 116,
           "enrollment_capacity": 120
         },
         {
@@ -40562,6 +40532,16 @@
         {
           "id": 7344,
           "enrollment_total": 119,
+          "enrollment_capacity": 120
+        },
+        {
+          "id": 7336,
+          "enrollment_total": 112,
+          "enrollment_capacity": 120
+        },
+        {
+          "id": 7335,
+          "enrollment_total": 116,
           "enrollment_capacity": 120
         }
       ],
@@ -41259,7 +41239,7 @@
           "enrollment_capacity": 30
         },
         {
-          "id": 7490,
+          "id": 7912,
           "enrollment_total": 32,
           "enrollment_capacity": 30
         },
@@ -41269,7 +41249,7 @@
           "enrollment_capacity": 30
         },
         {
-          "id": 7912,
+          "id": 7490,
           "enrollment_total": 32,
           "enrollment_capacity": 30
         }
@@ -41677,13 +41657,13 @@
           "enrollment_capacity": 20
         },
         {
-          "id": 7202,
-          "enrollment_total": 15,
+          "id": 7276,
+          "enrollment_total": 22,
           "enrollment_capacity": 20
         },
         {
-          "id": 7276,
-          "enrollment_total": 22,
+          "id": 7202,
+          "enrollment_total": 15,
           "enrollment_capacity": 20
         }
       ],
@@ -42148,26 +42128,6 @@
           "enrollment_capacity": 42
         },
         {
-          "id": 7346,
-          "enrollment_total": 35,
-          "enrollment_capacity": 42
-        },
-        {
-          "id": 7347,
-          "enrollment_total": 40,
-          "enrollment_capacity": 42
-        },
-        {
-          "id": 7348,
-          "enrollment_total": 41,
-          "enrollment_capacity": 42
-        },
-        {
-          "id": 7349,
-          "enrollment_total": 42,
-          "enrollment_capacity": 42
-        },
-        {
           "id": 7351,
           "enrollment_total": 41,
           "enrollment_capacity": 42
@@ -42188,13 +42148,33 @@
           "enrollment_capacity": 42
         },
         {
+          "id": 7350,
+          "enrollment_total": 42,
+          "enrollment_capacity": 42
+        },
+        {
+          "id": 7348,
+          "enrollment_total": 41,
+          "enrollment_capacity": 42
+        },
+        {
           "id": 7352,
           "enrollment_total": 41,
           "enrollment_capacity": 42
         },
         {
-          "id": 7350,
+          "id": 7349,
           "enrollment_total": 42,
+          "enrollment_capacity": 42
+        },
+        {
+          "id": 7347,
+          "enrollment_total": 40,
+          "enrollment_capacity": 42
+        },
+        {
+          "id": 7346,
+          "enrollment_total": 35,
           "enrollment_capacity": 42
         },
         {
@@ -43151,7 +43131,13 @@
         "liked": 0.8,
         "filled_count": 20
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 7470,
+          "enrollment_total": 4,
+          "enrollment_capacity": 12
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -43495,13 +43481,13 @@
           "enrollment_capacity": 70
         },
         {
-          "id": 7254,
-          "enrollment_total": 20,
+          "id": 7400,
+          "enrollment_total": 9,
           "enrollment_capacity": 40
         },
         {
-          "id": 7400,
-          "enrollment_total": 9,
+          "id": 7254,
+          "enrollment_total": 20,
           "enrollment_capacity": 40
         }
       ],
@@ -43917,7 +43903,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 7304,
+          "enrollment_total": 14,
+          "enrollment_capacity": 20
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -44163,7 +44155,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 7442,
+          "enrollment_total": 8,
+          "enrollment_capacity": 20
+        }
+      ]
     },
     {
       "id": 995,
@@ -54453,13 +54451,7 @@
         "liked": 0.5,
         "filled_count": 4
       },
-      "sections": [
-        {
-          "id": 6229,
-          "enrollment_total": 37,
-          "enrollment_capacity": 42
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [
         "afm276",
@@ -54705,13 +54697,23 @@
           "enrollment_capacity": 28
         },
         {
-          "id": 3873,
-          "enrollment_total": 18,
+          "id": 3876,
+          "enrollment_total": 28,
           "enrollment_capacity": 28
         },
         {
-          "id": 3876,
+          "id": 4365,
           "enrollment_total": 28,
+          "enrollment_capacity": 28
+        },
+        {
+          "id": 4360,
+          "enrollment_total": 28,
+          "enrollment_capacity": 28
+        },
+        {
+          "id": 3873,
+          "enrollment_total": 18,
           "enrollment_capacity": 28
         },
         {
@@ -54727,16 +54729,6 @@
         {
           "id": 4027,
           "enrollment_total": 27,
-          "enrollment_capacity": 28
-        },
-        {
-          "id": 4365,
-          "enrollment_total": 28,
-          "enrollment_capacity": 28
-        },
-        {
-          "id": 4360,
-          "enrollment_total": 28,
           "enrollment_capacity": 28
         },
         {
@@ -55327,6 +55319,26 @@
           "enrollment_capacity": 30
         },
         {
+          "id": 3908,
+          "enrollment_total": 30,
+          "enrollment_capacity": 30
+        },
+        {
+          "id": 3906,
+          "enrollment_total": 30,
+          "enrollment_capacity": 30
+        },
+        {
+          "id": 3910,
+          "enrollment_total": 30,
+          "enrollment_capacity": 30
+        },
+        {
+          "id": 3903,
+          "enrollment_total": 30,
+          "enrollment_capacity": 30
+        },
+        {
           "id": 3905,
           "enrollment_total": 28,
           "enrollment_capacity": 30
@@ -55359,26 +55371,6 @@
         {
           "id": 3911,
           "enrollment_total": 29,
-          "enrollment_capacity": 30
-        },
-        {
-          "id": 3908,
-          "enrollment_total": 30,
-          "enrollment_capacity": 30
-        },
-        {
-          "id": 3906,
-          "enrollment_total": 30,
-          "enrollment_capacity": 30
-        },
-        {
-          "id": 3910,
-          "enrollment_total": 30,
-          "enrollment_capacity": 30
-        },
-        {
-          "id": 3903,
-          "enrollment_total": 30,
           "enrollment_capacity": 30
         }
       ],
@@ -57414,7 +57406,7 @@
       "sections": [
         {
           "id": 6294,
-          "enrollment_total": 127,
+          "enrollment_total": 126,
           "enrollment_capacity": 200
         }
       ],
@@ -60918,7 +60910,13 @@
         "liked": 0.8269230769230769,
         "filled_count": 52
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 6347,
+          "enrollment_total": 64,
+          "enrollment_capacity": 70
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "syde548"
@@ -62728,13 +62726,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 6567,
-          "enrollment_total": 8,
-          "enrollment_capacity": 8
-        }
-      ]
+      "sections": []
     },
     {
       "id": 1487,
@@ -64284,7 +64276,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 8938,
+          "enrollment_total": 18,
+          "enrollment_capacity": 24
+        }
+      ]
     },
     {
       "id": 1568,
@@ -65117,7 +65115,13 @@
         "liked": 1,
         "filled_count": 1
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 4280,
+          "enrollment_total": 25,
+          "enrollment_capacity": 25
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "gbda210"
@@ -68020,13 +68024,8 @@
           "enrollment_capacity": 40
         },
         {
-          "id": 6974,
-          "enrollment_total": 34,
-          "enrollment_capacity": 40
-        },
-        {
-          "id": 7106,
-          "enrollment_total": 33,
+          "id": 7258,
+          "enrollment_total": 36,
           "enrollment_capacity": 40
         },
         {
@@ -68035,8 +68034,13 @@
           "enrollment_capacity": 40
         },
         {
-          "id": 7258,
-          "enrollment_total": 36,
+          "id": 7106,
+          "enrollment_total": 33,
+          "enrollment_capacity": 40
+        },
+        {
+          "id": 6974,
+          "enrollment_total": 34,
           "enrollment_capacity": 40
         }
       ],
@@ -68063,7 +68067,7 @@
       "sections": [
         {
           "id": 7407,
-          "enrollment_total": 382,
+          "enrollment_total": 381,
           "enrollment_capacity": 400
         }
       ],
@@ -68269,12 +68273,12 @@
           "enrollment_capacity": 24
         },
         {
-          "id": 7263,
+          "id": 7264,
           "enrollment_total": 24,
           "enrollment_capacity": 24
         },
         {
-          "id": 7264,
+          "id": 7263,
           "enrollment_total": 24,
           "enrollment_capacity": 24
         }
@@ -70456,9 +70460,9 @@
       },
       "sections": [
         {
-          "id": 8985,
-          "enrollment_total": 3,
-          "enrollment_capacity": 30
+          "id": 9123,
+          "enrollment_total": 1,
+          "enrollment_capacity": 1
         },
         {
           "id": 9019,
@@ -70466,9 +70470,9 @@
           "enrollment_capacity": 1
         },
         {
-          "id": 9123,
-          "enrollment_total": 1,
-          "enrollment_capacity": 1
+          "id": 8985,
+          "enrollment_total": 3,
+          "enrollment_capacity": 30
         }
       ]
     },
@@ -77586,13 +77590,7 @@
         "liked": 0.6666666666666666,
         "filled_count": 3
       },
-      "sections": [
-        {
-          "id": 5234,
-          "enrollment_total": 4,
-          "enrollment_capacity": 10
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -77769,13 +77767,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 5433,
-          "enrollment_total": 10,
-          "enrollment_capacity": 20
-        }
-      ]
+      "sections": []
     },
     {
       "id": 2024,
@@ -79805,7 +79797,7 @@
         },
         {
           "id": 3285,
-          "enrollment_total": 58,
+          "enrollment_total": 57,
           "enrollment_capacity": 65
         },
         {
@@ -79842,7 +79834,7 @@
         },
         {
           "id": 4288,
-          "enrollment_total": 206,
+          "enrollment_total": 205,
           "enrollment_capacity": 250
         },
         {
@@ -82843,7 +82835,7 @@
       "sections": [
         {
           "id": 3701,
-          "enrollment_total": 64,
+          "enrollment_total": 63,
           "enrollment_capacity": 66
         }
       ],
@@ -83348,7 +83340,7 @@
       "sections": [
         {
           "id": 4324,
-          "enrollment_total": 21,
+          "enrollment_total": 20,
           "enrollment_capacity": 45
         }
       ],
@@ -87083,13 +87075,7 @@
         "liked": 1,
         "filled_count": 3
       },
-      "sections": [
-        {
-          "id": 5800,
-          "enrollment_total": 46,
-          "enrollment_capacity": 80
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -88135,6 +88121,11 @@
           "enrollment_capacity": 25
         },
         {
+          "id": 3394,
+          "enrollment_total": 22,
+          "enrollment_capacity": 25
+        },
+        {
           "id": 3397,
           "enrollment_total": 19,
           "enrollment_capacity": 25
@@ -88157,11 +88148,6 @@
         {
           "id": 3393,
           "enrollment_total": 23,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 3394,
-          "enrollment_total": 22,
           "enrollment_capacity": 25
         },
         {
@@ -88213,13 +88199,28 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 8710,
-          "enrollment_total": 21,
+          "id": 8707,
+          "enrollment_total": 25,
           "enrollment_capacity": 25
         },
         {
-          "id": 8707,
+          "id": 8896,
           "enrollment_total": 25,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 8005,
+          "enrollment_total": 25,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 8711,
+          "enrollment_total": 25,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 8710,
+          "enrollment_total": 21,
           "enrollment_capacity": 25
         },
         {
@@ -88230,11 +88231,6 @@
         {
           "id": 8007,
           "enrollment_total": 22,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 8896,
-          "enrollment_total": 25,
           "enrollment_capacity": 25
         },
         {
@@ -88255,16 +88251,6 @@
         {
           "id": 8898,
           "enrollment_total": 20,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 8005,
-          "enrollment_total": 25,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 8711,
-          "enrollment_total": 25,
           "enrollment_capacity": 25
         },
         {
@@ -89720,18 +89706,7 @@
         "liked": 0.625,
         "filled_count": 16
       },
-      "sections": [
-        {
-          "id": 3690,
-          "enrollment_total": 17,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 4234,
-          "enrollment_total": 23,
-          "enrollment_capacity": 25
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -91514,12 +91489,12 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 3550,
+          "id": 3531,
           "enrollment_total": 23,
           "enrollment_capacity": 25
         },
         {
-          "id": 3531,
+          "id": 3550,
           "enrollment_total": 23,
           "enrollment_capacity": 25
         }
@@ -92761,18 +92736,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 3578,
-          "enrollment_total": 1,
-          "enrollment_capacity": 1
-        },
-        {
-          "id": 3190,
-          "enrollment_total": 0,
-          "enrollment_capacity": 1
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": []
     },
@@ -93945,13 +93909,7 @@
         "liked": 1,
         "filled_count": 6
       },
-      "sections": [
-        {
-          "id": 4917,
-          "enrollment_total": 66,
-          "enrollment_capacity": 70
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -96965,7 +96923,13 @@
         "liked": 0.21428571428571427,
         "filled_count": 14
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 5664,
+          "enrollment_total": 39,
+          "enrollment_capacity": 55
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -97139,11 +97103,6 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 7994,
-          "enrollment_total": 24,
-          "enrollment_capacity": 25
-        },
-        {
           "id": 7996,
           "enrollment_total": 15,
           "enrollment_capacity": 25
@@ -97151,6 +97110,11 @@
         {
           "id": 7995,
           "enrollment_total": 18,
+          "enrollment_capacity": 25
+        },
+        {
+          "id": 7994,
+          "enrollment_total": 24,
           "enrollment_capacity": 25
         }
       ],
@@ -99819,18 +99783,7 @@
         "liked": 0.8064516129032258,
         "filled_count": 31
       },
-      "sections": [
-        {
-          "id": 3273,
-          "enrollment_total": 22,
-          "enrollment_capacity": 25
-        },
-        {
-          "id": 3274,
-          "enrollment_total": 18,
-          "enrollment_capacity": 25
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": []
     },
@@ -103512,7 +103465,7 @@
       "sections": [
         {
           "id": 3201,
-          "enrollment_total": 4,
+          "enrollment_total": 5,
           "enrollment_capacity": 10
         }
       ]
@@ -104083,7 +104036,7 @@
       "sections": [
         {
           "id": 3277,
-          "enrollment_total": 20,
+          "enrollment_total": 19,
           "enrollment_capacity": 40
         }
       ],
@@ -106272,7 +106225,7 @@
         },
         {
           "id": 4188,
-          "enrollment_total": 32,
+          "enrollment_total": 31,
           "enrollment_capacity": 32
         }
       ],
@@ -108479,7 +108432,7 @@
         },
         {
           "id": 5446,
-          "enrollment_total": 120,
+          "enrollment_total": 119,
           "enrollment_capacity": 110
         },
         {
@@ -108534,7 +108487,7 @@
         },
         {
           "id": 4808,
-          "enrollment_total": 108,
+          "enrollment_total": 107,
           "enrollment_capacity": 105
         },
         {
@@ -117833,13 +117786,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 3410,
-          "enrollment_total": 0,
-          "enrollment_capacity": 8
-        }
-      ]
+      "sections": []
     },
     {
       "id": 3384,
@@ -126305,17 +126252,17 @@
           "enrollment_capacity": 5
         },
         {
+          "id": 3852,
+          "enrollment_total": 0,
+          "enrollment_capacity": 5
+        },
+        {
           "id": 4126,
           "enrollment_total": 0,
           "enrollment_capacity": 5
         },
         {
           "id": 3853,
-          "enrollment_total": 0,
-          "enrollment_capacity": 5
-        },
-        {
-          "id": 3852,
           "enrollment_total": 0,
           "enrollment_capacity": 5
         },
@@ -126965,6 +126912,16 @@
           "enrollment_capacity": 5
         },
         {
+          "id": 9129,
+          "enrollment_total": 0,
+          "enrollment_capacity": 5
+        },
+        {
+          "id": 9128,
+          "enrollment_total": 0,
+          "enrollment_capacity": 5
+        },
+        {
           "id": 3728,
           "enrollment_total": 0,
           "enrollment_capacity": 5
@@ -127000,6 +126957,11 @@
           "enrollment_capacity": 5
         },
         {
+          "id": 3408,
+          "enrollment_total": 0,
+          "enrollment_capacity": 5
+        },
+        {
           "id": 3443,
           "enrollment_total": 0,
           "enrollment_capacity": 5
@@ -127010,7 +126972,7 @@
           "enrollment_capacity": 5
         },
         {
-          "id": 3408,
+          "id": 9127,
           "enrollment_total": 0,
           "enrollment_capacity": 5
         },
@@ -129919,13 +129881,7 @@
         "liked": 1,
         "filled_count": 3
       },
-      "sections": [
-        {
-          "id": 2972,
-          "enrollment_total": 8,
-          "enrollment_capacity": 10
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -131690,7 +131646,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 8035,
+          "enrollment_total": 38,
+          "enrollment_capacity": 50
+        }
+      ]
     },
     {
       "id": 9323,
@@ -140039,11 +140001,6 @@
           "enrollment_capacity": 20
         },
         {
-          "id": 2898,
-          "enrollment_total": 18,
-          "enrollment_capacity": 20
-        },
-        {
           "id": 2894,
           "enrollment_total": 19,
           "enrollment_capacity": 20
@@ -140056,6 +140013,11 @@
         {
           "id": 2942,
           "enrollment_total": 19,
+          "enrollment_capacity": 20
+        },
+        {
+          "id": 2898,
+          "enrollment_total": 18,
           "enrollment_capacity": 20
         },
         {
@@ -140572,13 +140534,13 @@
           "enrollment_capacity": 20
         },
         {
-          "id": 2912,
-          "enrollment_total": 18,
+          "id": 2916,
+          "enrollment_total": 19,
           "enrollment_capacity": 20
         },
         {
-          "id": 2916,
-          "enrollment_total": 19,
+          "id": 2912,
+          "enrollment_total": 18,
           "enrollment_capacity": 20
         },
         {
@@ -140835,7 +140797,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 9120,
+          "enrollment_total": 1,
+          "enrollment_capacity": 1000
+        }
+      ]
     },
     {
       "id": 4076,
@@ -141028,6 +140996,16 @@
           "enrollment_capacity": 20
         },
         {
+          "id": 2923,
+          "enrollment_total": 16,
+          "enrollment_capacity": 20
+        },
+        {
+          "id": 3025,
+          "enrollment_total": 17,
+          "enrollment_capacity": 20
+        },
+        {
           "id": 2927,
           "enrollment_total": 18,
           "enrollment_capacity": 20
@@ -141038,23 +141016,13 @@
           "enrollment_capacity": 20
         },
         {
-          "id": 3023,
-          "enrollment_total": 18,
-          "enrollment_capacity": 20
-        },
-        {
-          "id": 3025,
-          "enrollment_total": 17,
-          "enrollment_capacity": 20
-        },
-        {
           "id": 2922,
           "enrollment_total": 17,
           "enrollment_capacity": 20
         },
         {
-          "id": 2923,
-          "enrollment_total": 16,
+          "id": 3023,
+          "enrollment_total": 18,
           "enrollment_capacity": 20
         }
       ],
@@ -146332,13 +146300,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 8062,
-          "enrollment_total": 14,
-          "enrollment_capacity": 20
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -147015,7 +146977,13 @@
         "liked": 0.46153846153846156,
         "filled_count": 13
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 9014,
+          "enrollment_total": 14,
+          "enrollment_capacity": 15
+        }
+      ],
       "units": 0.5,
       "crossListed": [
         "soc280"
@@ -148993,13 +148961,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 7982,
-          "enrollment_total": 5,
-          "enrollment_capacity": 5
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "crossListed": [
         "commst430"
@@ -149703,7 +149665,7 @@
         },
         {
           "id": 8165,
-          "enrollment_total": 120,
+          "enrollment_total": 119,
           "enrollment_capacity": 134
         },
         {
@@ -149814,7 +149776,7 @@
         },
         {
           "id": 6071,
-          "enrollment_total": 107,
+          "enrollment_total": 106,
           "enrollment_capacity": 105
         },
         {
@@ -149911,7 +149873,7 @@
         },
         {
           "id": 8181,
-          "enrollment_total": 122,
+          "enrollment_total": 121,
           "enrollment_capacity": 134
         },
         {
@@ -150333,7 +150295,7 @@
         },
         {
           "id": 6270,
-          "enrollment_total": 94,
+          "enrollment_total": 95,
           "enrollment_capacity": 120
         },
         {
@@ -150368,7 +150330,7 @@
         },
         {
           "id": 6267,
-          "enrollment_total": 108,
+          "enrollment_total": 109,
           "enrollment_capacity": 120
         },
         {
@@ -150505,12 +150467,12 @@
         },
         {
           "id": 6409,
-          "enrollment_total": 127,
+          "enrollment_total": 128,
           "enrollment_capacity": 140
         },
         {
           "id": 6626,
-          "enrollment_total": 55,
+          "enrollment_total": 57,
           "enrollment_capacity": 140
         },
         {
@@ -150525,7 +150487,7 @@
         },
         {
           "id": 5992,
-          "enrollment_total": 125,
+          "enrollment_total": 126,
           "enrollment_capacity": 140
         },
         {
@@ -150540,12 +150502,12 @@
         },
         {
           "id": 6407,
-          "enrollment_total": 116,
+          "enrollment_total": 117,
           "enrollment_capacity": 140
         },
         {
           "id": 6255,
-          "enrollment_total": 120,
+          "enrollment_total": 122,
           "enrollment_capacity": 140
         },
         {
@@ -150645,12 +150607,12 @@
       "sections": [
         {
           "id": 5937,
-          "enrollment_total": 73,
+          "enrollment_total": 72,
           "enrollment_capacity": 100
         },
         {
           "id": 6301,
-          "enrollment_total": 52,
+          "enrollment_total": 51,
           "enrollment_capacity": 100
         }
       ],
@@ -150721,18 +150683,7 @@
         "liked": 0.9291666666666667,
         "filled_count": 240
       },
-      "sections": [
-        {
-          "id": 5938,
-          "enrollment_total": 40,
-          "enrollment_capacity": 100
-        },
-        {
-          "id": 6302,
-          "enrollment_total": 39,
-          "enrollment_capacity": 100
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [
         "math116",
@@ -151265,7 +151216,7 @@
       "sections": [
         {
           "id": 5941,
-          "enrollment_total": 129,
+          "enrollment_total": 127,
           "enrollment_capacity": 160
         }
       ],
@@ -151316,7 +151267,13 @@
         "liked": 0.5446428571428571,
         "filled_count": 112
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 5942,
+          "enrollment_total": 107,
+          "enrollment_capacity": 120
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "amath250",
@@ -151419,12 +151376,12 @@
         },
         {
           "id": 5945,
-          "enrollment_total": 113,
+          "enrollment_total": 114,
           "enrollment_capacity": 121
         },
         {
           "id": 6592,
-          "enrollment_total": 117,
+          "enrollment_total": 118,
           "enrollment_capacity": 150
         }
       ],
@@ -151530,7 +151487,7 @@
       "sections": [
         {
           "id": 5946,
-          "enrollment_total": 110,
+          "enrollment_total": 111,
           "enrollment_capacity": 122
         },
         {
@@ -151640,12 +151597,12 @@
       "sections": [
         {
           "id": 5948,
-          "enrollment_total": 105,
+          "enrollment_total": 106,
           "enrollment_capacity": 115
         },
         {
           "id": 5949,
-          "enrollment_total": 102,
+          "enrollment_total": 105,
           "enrollment_capacity": 115
         },
         {
@@ -151655,7 +151612,7 @@
         },
         {
           "id": 6443,
-          "enrollment_total": 46,
+          "enrollment_total": 48,
           "enrollment_capacity": 115
         }
       ],
@@ -151752,7 +151709,7 @@
       "sections": [
         {
           "id": 6010,
-          "enrollment_total": 25,
+          "enrollment_total": 23,
           "enrollment_capacity": 60
         }
       ],
@@ -151791,7 +151748,7 @@
       "sections": [
         {
           "id": 6011,
-          "enrollment_total": 30,
+          "enrollment_total": 29,
           "enrollment_capacity": 50
         }
       ],
@@ -151838,7 +151795,7 @@
       "sections": [
         {
           "id": 6012,
-          "enrollment_total": 63,
+          "enrollment_total": 57,
           "enrollment_capacity": 70
         }
       ],
@@ -153089,13 +153046,7 @@
         "liked": 0.7678571428571429,
         "filled_count": 56
       },
-      "sections": [
-        {
-          "id": 4604,
-          "enrollment_total": 85,
-          "enrollment_capacity": 98
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -155892,7 +155843,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": []
+      "sections": [
+        {
+          "id": 7941,
+          "enrollment_total": 28,
+          "enrollment_capacity": 30
+        }
+      ]
     },
     {
       "id": 4466,
@@ -166033,7 +165990,7 @@
         },
         {
           "id": 6450,
-          "enrollment_total": 2008,
+          "enrollment_total": 2006,
           "enrollment_capacity": 2142
         },
         {
@@ -169826,7 +169783,13 @@
         "liked": 0.42105263157894735,
         "filled_count": 19
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 5119,
+          "enrollment_total": 98,
+          "enrollment_capacity": 123
+        }
+      ],
       "units": 0.25,
       "antireqCodes": [],
       "prereqAst": {
@@ -170447,13 +170410,7 @@
         "liked": 1,
         "filled_count": 10
       },
-      "sections": [
-        {
-          "id": 5123,
-          "enrollment_total": 42,
-          "enrollment_capacity": 50
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [
         "chem233",
@@ -172106,7 +172063,18 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 7921,
+          "enrollment_total": 44,
+          "enrollment_capacity": 45
+        },
+        {
+          "id": 7922,
+          "enrollment_total": 44,
+          "enrollment_capacity": 45
+        }
+      ],
       "units": 0.25,
       "antireqCodes": [],
       "prereqAst": {
@@ -175568,13 +175536,7 @@
         "liked": 0.875,
         "filled_count": 8
       },
-      "sections": [
-        {
-          "id": 4469,
-          "enrollment_total": 35,
-          "enrollment_capacity": 40
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [
         "pacs301"
@@ -179905,13 +179867,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 7411,
-          "enrollment_total": 38,
-          "enrollment_capacity": 50
-        }
-      ],
+      "sections": [],
       "units": 0.25,
       "antireqCodes": [],
       "prereqAst": {
@@ -185922,7 +185878,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 7475,
+          "enrollment_total": 103,
+          "enrollment_capacity": 225
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "phys111",
@@ -185988,8 +185950,8 @@
           "enrollment_capacity": 72
         },
         {
-          "id": 7003,
-          "enrollment_total": 43,
+          "id": 7005,
+          "enrollment_total": 51,
           "enrollment_capacity": 72
         },
         {
@@ -185998,8 +185960,8 @@
           "enrollment_capacity": 72
         },
         {
-          "id": 7005,
-          "enrollment_total": 51,
+          "id": 7003,
+          "enrollment_total": 43,
           "enrollment_capacity": 72
         },
         {
@@ -186227,8 +186189,8 @@
           "enrollment_capacity": 75
         },
         {
-          "id": 7018,
-          "enrollment_total": 57,
+          "id": 7142,
+          "enrollment_total": 45,
           "enrollment_capacity": 75
         },
         {
@@ -186237,8 +186199,8 @@
           "enrollment_capacity": 75
         },
         {
-          "id": 7142,
-          "enrollment_total": 45,
+          "id": 7018,
+          "enrollment_total": 57,
           "enrollment_capacity": 75
         }
       ],
@@ -187355,12 +187317,12 @@
       "sections": [
         {
           "id": 7317,
-          "enrollment_total": 85,
+          "enrollment_total": 84,
           "enrollment_capacity": 150
         },
         {
           "id": 7427,
-          "enrollment_total": 199,
+          "enrollment_total": 198,
           "enrollment_capacity": 300
         },
         {
@@ -187464,7 +187426,7 @@
         },
         {
           "id": 8398,
-          "enrollment_total": 147,
+          "enrollment_total": 146,
           "enrollment_capacity": 150
         }
       ],
@@ -187572,8 +187534,8 @@
           "enrollment_capacity": 36
         },
         {
-          "id": 7480,
-          "enrollment_total": 16,
+          "id": 7482,
+          "enrollment_total": 11,
           "enrollment_capacity": 36
         },
         {
@@ -187582,8 +187544,8 @@
           "enrollment_capacity": 36
         },
         {
-          "id": 7482,
-          "enrollment_total": 11,
+          "id": 7480,
+          "enrollment_total": 16,
           "enrollment_capacity": 36
         }
       ],
@@ -188150,7 +188112,13 @@
         "liked": 0.6666666666666666,
         "filled_count": 39
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 7212,
+          "enrollment_total": 46,
+          "enrollment_capacity": 80
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -190049,13 +190017,7 @@
         "liked": 1,
         "filled_count": 4
       },
-      "sections": [
-        {
-          "id": 7271,
-          "enrollment_total": 38,
-          "enrollment_capacity": 54
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -191596,7 +191558,7 @@
       "sections": [
         {
           "id": 7062,
-          "enrollment_total": 29,
+          "enrollment_total": 28,
           "enrollment_capacity": 30
         }
       ]
@@ -196937,7 +196899,13 @@
         "liked": 0.5,
         "filled_count": 6
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 6614,
+          "enrollment_total": 19,
+          "enrollment_capacity": 20
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -202586,7 +202554,28 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 3732,
+          "enrollment_total": 1,
+          "enrollment_capacity": 1
+        },
+        {
+          "id": 3849,
+          "enrollment_total": 0,
+          "enrollment_capacity": 1
+        },
+        {
+          "id": 3846,
+          "enrollment_total": 0,
+          "enrollment_capacity": 1
+        },
+        {
+          "id": 3843,
+          "enrollment_total": 0,
+          "enrollment_capacity": 1
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -206575,12 +206564,12 @@
           "enrollment_capacity": 25
         },
         {
-          "id": 4006,
+          "id": 3523,
           "enrollment_total": 25,
           "enrollment_capacity": 25
         },
         {
-          "id": 3523,
+          "id": 4006,
           "enrollment_total": 25,
           "enrollment_capacity": 25
         }
@@ -211474,7 +211463,7 @@
         },
         {
           "id": 3345,
-          "enrollment_total": 4,
+          "enrollment_total": 5,
           "enrollment_capacity": 9
         },
         {
@@ -216566,7 +216555,18 @@
         "liked": 0.8461538461538461,
         "filled_count": 26
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 2852,
+          "enrollment_total": 51,
+          "enrollment_capacity": 85
+        },
+        {
+          "id": 8716,
+          "enrollment_total": 65,
+          "enrollment_capacity": 85
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -224669,7 +224669,7 @@
       "sections": [
         {
           "id": 7425,
-          "enrollment_total": 8,
+          "enrollment_total": 6,
           "enrollment_capacity": 20
         }
       ],
@@ -230614,13 +230614,7 @@
         "liked": 0.42857142857142855,
         "filled_count": 7
       },
-      "sections": [
-        {
-          "id": 8185,
-          "enrollment_total": 34,
-          "enrollment_capacity": 90
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -232812,7 +232806,13 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 8980,
+          "enrollment_total": 5,
+          "enrollment_capacity": 5
+        }
+      ],
       "units": 0.5,
       "crossListed": [
         "ls409"
@@ -237980,13 +237980,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 7535,
-          "enrollment_total": 24,
-          "enrollment_capacity": 75
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -240367,8 +240361,13 @@
         },
         {
           "id": 6533,
-          "enrollment_total": 189,
+          "enrollment_total": 190,
           "enrollment_capacity": 250
+        },
+        {
+          "id": 6535,
+          "enrollment_total": 161,
+          "enrollment_capacity": 200
         },
         {
           "id": 6372,
@@ -240378,11 +240377,6 @@
         {
           "id": 6534,
           "enrollment_total": 199,
-          "enrollment_capacity": 200
-        },
-        {
-          "id": 6535,
-          "enrollment_total": 159,
           "enrollment_capacity": 200
         }
       ],
@@ -240486,13 +240480,13 @@
           "enrollment_capacity": 150
         },
         {
-          "id": 6375,
-          "enrollment_total": 93,
+          "id": 6540,
+          "enrollment_total": 137,
           "enrollment_capacity": 150
         },
         {
-          "id": 6540,
-          "enrollment_total": 137,
+          "id": 6375,
+          "enrollment_total": 93,
           "enrollment_capacity": 150
         }
       ],
@@ -240613,7 +240607,7 @@
       "sections": [
         {
           "id": 6172,
-          "enrollment_total": 51,
+          "enrollment_total": 48,
           "enrollment_capacity": 100
         }
       ],
@@ -241561,7 +241555,13 @@
         "liked": 0.6071428571428571,
         "filled_count": 28
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 6110,
+          "enrollment_total": 59,
+          "enrollment_capacity": 96
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [
         "stat322",
@@ -243013,13 +243013,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 6293,
-          "enrollment_total": 14,
-          "enrollment_capacity": 25
-        }
-      ]
+      "sections": []
     },
     {
       "id": 7185,
@@ -244079,13 +244073,7 @@
         "liked": null,
         "filled_count": 0
       },
-      "sections": [
-        {
-          "id": 8003,
-          "enrollment_total": 10,
-          "enrollment_capacity": 50
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": []
     },
@@ -244805,7 +244793,18 @@
         "liked": 1,
         "filled_count": 1
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 6915,
+          "enrollment_total": 29,
+          "enrollment_capacity": 35
+        },
+        {
+          "id": 6916,
+          "enrollment_total": 29,
+          "enrollment_capacity": 35
+        }
+      ],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -247238,7 +247237,13 @@
         "liked": 0.3333333333333333,
         "filled_count": 6
       },
-      "sections": [],
+      "sections": [
+        {
+          "id": 4630,
+          "enrollment_total": 104,
+          "enrollment_capacity": 110
+        }
+      ],
       "units": 0,
       "antireqCodes": [],
       "prereqAst": {
@@ -247414,7 +247419,7 @@
       "sections": [
         {
           "id": 4643,
-          "enrollment_total": 97,
+          "enrollment_total": 94,
           "enrollment_capacity": 110
         }
       ],
@@ -248339,13 +248344,7 @@
         "liked": 1,
         "filled_count": 8
       },
-      "sections": [
-        {
-          "id": 8216,
-          "enrollment_total": 41,
-          "enrollment_capacity": 45
-        }
-      ],
+      "sections": [],
       "units": 0.5,
       "antireqCodes": [],
       "prereqAst": {
@@ -252173,12 +252172,12 @@
           "enrollment_capacity": 1
         },
         {
-          "id": 7557,
+          "id": 7555,
           "enrollment_total": 0,
           "enrollment_capacity": 1
         },
         {
-          "id": 7555,
+          "id": 7557,
           "enrollment_total": 0,
           "enrollment_capacity": 1
         },
